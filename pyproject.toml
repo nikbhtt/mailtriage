@@ -1,0 +1,23 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "mailtriage"
+version = "0.1.0"
+description = "Sort customer support emails into queues, pull out order IDs, and flag urgent or legal-risk messages. Rules first, small ML model as fallback, FastAPI endpoint."
+readme = "README.md"
+license = {text = "MIT"}
+authors = [{name = "Nikhil Bhatt"}]
+requires-python = ">=3.10"
+dependencies = ["scikit-learn>=1.3"]
+
+[project.optional-dependencies]
+api = ["fastapi>=0.110", "httpx>=0.27"]
+dev = ["pytest>=7", "fastapi>=0.110", "httpx>=0.27"]
+
+[project.scripts]
+mailtriage = "mailtriage.cli:main"
+
+[tool.setuptools]
+packages = ["mailtriage"]
