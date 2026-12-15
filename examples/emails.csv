@@ -1,0 +1,4 @@
+id,from,subject,body
+T-1001,meera@bigclient.example,Cancel,Please cancel order ORD-660012 before it ships.
+T-1002,joe@example.com,Invoice,I need a GST invoice for order ORD-660099 for my company accounts.
+T-1003,sam@example.com,hmm,The jacket arrived but it is the wrong colour.
